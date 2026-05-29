@@ -1,0 +1,18 @@
+{
+  "name": "prashant-mishra-portfolio",
+  "version": "1.0.0",
+  "description": "Interactive developer portfolio for Prashant Kumar Mishra",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx serve ."
+  },
+  "keywords": [
+    "portfolio",
+    "developer",
+    "terminal",
+    "static-site"
+  ],
+  "author": "Prashant Kumar Mishra",
+  "license": "ISC"
+}
