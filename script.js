@@ -350,8 +350,8 @@ Expected B.Tech Graduation: June 2027.
         responseLine.innerHTML = `
 <span class="output-success">Email</span>  : prashantkumarmishra003@gmail.com
 <span class="output-success">Phone</span>  : +91 9508180354
-<span class="output-success">GitHub</span> : github.com/prashantkumarmishra003
-<span class="output-success">LinkedIn</span>: linkedin.com/in/prashant-kumar-mishra-003
+<span class="output-success">GitHub</span> : github.com/prashantmishra45
+<span class="output-success">LinkedIn</span>: linkedin.com/in/prashant-mishra-ro45
         `;
         break;
 
